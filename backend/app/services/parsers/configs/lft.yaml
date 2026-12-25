@@ -1,0 +1,92 @@
+report_type: LFT
+display_name: Liver Function Test
+parser_version: "1.0.0"
+header_keywords:
+  - liver function test
+  - lft
+  - hepatic function panel
+  - liver panel
+tests:
+  - canonical_name: bilirubin_total
+    display_name: Total Bilirubin
+    default_unit: mg/dL
+    synonyms:
+      - total bilirubin
+      - bilirubin total
+      - bilirubin - total
+      - t. bilirubin
+      - tbil
+  - canonical_name: bilirubin_direct
+    display_name: Direct Bilirubin
+    default_unit: mg/dL
+    synonyms:
+      - direct bilirubin
+      - bilirubin direct
+      - conjugated bilirubin
+      - d. bilirubin
+      - dbil
+  - canonical_name: bilirubin_indirect
+    display_name: Indirect Bilirubin
+    default_unit: mg/dL
+    synonyms:
+      - indirect bilirubin
+      - bilirubin indirect
+      - unconjugated bilirubin
+  - canonical_name: ast
+    display_name: AST (SGOT)
+    default_unit: U/L
+    synonyms:
+      - ast
+      - sgot
+      - ast (sgot)
+      - sgot (ast)
+      - aspartate aminotransferase
+  - canonical_name: alt
+    display_name: ALT (SGPT)
+    default_unit: U/L
+    synonyms:
+      - alt
+      - sgpt
+      - alt (sgpt)
+      - sgpt (alt)
+      - alanine aminotransferase
+  - canonical_name: alp
+    display_name: Alkaline Phosphatase (ALP)
+    default_unit: U/L
+    synonyms:
+      - alp
+      - alkaline phosphatase
+      - alk phos
+  - canonical_name: ggt
+    display_name: GGT
+    default_unit: U/L
+    synonyms:
+      - ggt
+      - gamma glutamyl transferase
+      - gamma gt
+  - canonical_name: total_protein
+    display_name: Total Protein
+    default_unit: g/dL
+    synonyms:
+      - total protein
+      - serum total protein
+      - protein total
+  - canonical_name: albumin
+    display_name: Albumin
+    default_unit: g/dL
+    synonyms:
+      - albumin
+      - serum albumin
+  - canonical_name: globulin
+    display_name: Globulin
+    default_unit: g/dL
+    synonyms:
+      - globulin
+      - serum globulin
+  - canonical_name: ag_ratio
+    display_name: A/G Ratio
+    default_unit: ratio
+    synonyms:
+      - a/g ratio
+      - albumin/globulin ratio
+      - ag ratio

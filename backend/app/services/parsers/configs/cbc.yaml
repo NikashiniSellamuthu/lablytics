@@ -1,0 +1,120 @@
+report_type: CBC
+display_name: Complete Blood Count
+parser_version: "1.0.0"
+header_keywords:
+  - complete blood count
+  - cbc
+  - hemogram
+  - full blood count
+  - fbc
+tests:
+  - canonical_name: hemoglobin
+    display_name: Hemoglobin
+    default_unit: g/dL
+    synonyms:
+      - hemoglobin
+      - haemoglobin
+      - hb
+      - hgb
+      - hb %
+      - hgb level
+  - canonical_name: rbc_count
+    display_name: RBC Count
+    default_unit: million/uL
+    synonyms:
+      - rbc count
+      - red blood cell count
+      - rbc
+      - total rbc
+      - erythrocytes
+  - canonical_name: wbc_count
+    display_name: WBC Count
+    default_unit: /uL
+    synonyms:
+      - wbc count
+      - white blood cell count
+      - wbc
+      - total leucocyte count
+      - tlc
+      - total leukocyte count
+      - leukocytes
+  - canonical_name: platelet_count
+    display_name: Platelet Count
+    default_unit: /uL
+    synonyms:
+      - platelet count
+      - platelets
+      - plt
+      - thrombocytes
+  - canonical_name: hematocrit
+    display_name: Hematocrit (PCV)
+    default_unit: "%"
+    synonyms:
+      - hematocrit
+      - haematocrit
+      - hct
+      - pcv
+      - packed cell volume
+  - canonical_name: mcv
+    display_name: MCV
+    default_unit: fL
+    synonyms:
+      - mcv
+      - mean corpuscular volume
+  - canonical_name: mch
+    display_name: MCH
+    default_unit: pg
+    synonyms:
+      - mch
+      - mean corpuscular hemoglobin
+      - mean corpuscular haemoglobin
+  - canonical_name: mchc
+    display_name: MCHC
+    default_unit: g/dL
+    synonyms:
+      - mchc
+      - mean corpuscular hemoglobin concentration
+      - mean corpuscular haemoglobin concentration
+  - canonical_name: rdw
+    display_name: RDW
+    default_unit: "%"
+    synonyms:
+      - rdw
+      - rdw-cv
+      - red cell distribution width
+  - canonical_name: neutrophils
+    display_name: Neutrophils
+    default_unit: "%"
+    synonyms:
+      - neutrophils
+      - neutrophil
+      - polymorphs
+      - neut
+  - canonical_name: lymphocytes
+    display_name: Lymphocytes
+    default_unit: "%"
+    synonyms:
+      - lymphocytes
+      - lymphocyte
+      - lymph
+  - canonical_name: monocytes
+    display_name: Monocytes
+    default_unit: "%"
+    synonyms:
+      - monocytes
+      - monocyte
+      - mono
+  - canonical_name: eosinophils
+    display_name: Eosinophils
+    default_unit: "%"
+    synonyms:
+      - eosinophils
+      - eosinophil
+      - eos
+  - canonical_name: basophils
+    display_name: Basophils
+    default_unit: "%"
+    synonyms:
+      - basophils
+      - basophil
+      - baso

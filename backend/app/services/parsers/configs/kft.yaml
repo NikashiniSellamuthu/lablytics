@@ -1,0 +1,84 @@
+report_type: KFT
+display_name: Kidney Function Test
+parser_version: "1.0.0"
+header_keywords:
+  - kidney function test
+  - kft
+  - renal function test
+  - rft
+  - renal panel
+tests:
+  - canonical_name: urea
+    display_name: Blood Urea
+    default_unit: mg/dL
+    synonyms:
+      - urea
+      - blood urea
+      - serum urea
+  - canonical_name: bun
+    display_name: Blood Urea Nitrogen (BUN)
+    default_unit: mg/dL
+    synonyms:
+      - bun
+      - blood urea nitrogen
+      - urea nitrogen
+  - canonical_name: creatinine
+    display_name: Serum Creatinine
+    default_unit: mg/dL
+    synonyms:
+      - creatinine
+      - serum creatinine
+      - s. creatinine
+      - creat
+  - canonical_name: uric_acid
+    display_name: Uric Acid
+    default_unit: mg/dL
+    synonyms:
+      - uric acid
+      - serum uric acid
+      - s. uric acid
+  - canonical_name: egfr
+    display_name: eGFR
+    default_unit: mL/min/1.73m2
+    synonyms:
+      - egfr
+      - estimated gfr
+      - gfr
+  - canonical_name: sodium
+    display_name: Sodium
+    default_unit: mEq/L
+    synonyms:
+      - sodium
+      - na
+      - na+
+      - serum sodium
+  - canonical_name: potassium
+    display_name: Potassium
+    default_unit: mEq/L
+    synonyms:
+      - potassium
+      - k
+      - k+
+      - serum potassium
+  - canonical_name: chloride
+    display_name: Chloride
+    default_unit: mEq/L
+    synonyms:
+      - chloride
+      - cl
+      - cl-
+      - serum chloride
+  - canonical_name: calcium
+    display_name: Calcium
+    default_unit: mg/dL
+    synonyms:
+      - calcium
+      - serum calcium
+      - total calcium
+  - canonical_name: phosphorus
+    display_name: Phosphorus
+    default_unit: mg/dL
+    synonyms:
+      - phosphorus
+      - phosphate
+      - serum phosphorus
