@@ -1,0 +1,37 @@
+{
+  "appName": "LABLYTICS",
+  "tagline": "Read and track values printed on your lab reports — clearly and privately.",
+  "disclaimer": "LABLYTICS only helps you read and track values printed on your lab report. It does not diagnose conditions or recommend treatment. Please consult a qualified doctor for interpretation.",
+  "nav": {
+    "dashboard": "Dashboard",
+    "upload": "Upload Report",
+    "myReports": "My Reports",
+    "trends": "Trends",
+    "settings": "Profile & Settings",
+    "admin": "Admin Portal",
+    "logout": "Sign Out",
+    "login": "Sign In",
+    "register": "Create Account"
+  },
+  "dashboard": {
+    "title": "Your Lab Report Overview",
+    "totalReports": "Total Reports",
+    "verifiedReports": "Verified Reports",
+    "lastUpload": "Last Upload",
+    "quickUpload": "Upload a new report",
+    "quickTrends": "View trends",
+    "noUploads": "No reports uploaded yet."
+  },
+  "upload": {
+    "title": "Upload a Lab Report",
+    "dropzone": "Drag and drop your lab report here, or choose a file",
+    "allowedHint": "Accepted formats: PDF, PNG, JPG/JPEG (max 10 MB, up to 10 pages).",
+    "passwordPrompt": "This PDF is password-protected. Enter the password for this upload only (never stored).",
+    "submit": "Upload & Extract Values"
+  },
+  "trends": {
+    "title": "Track Values Over Time",
+    "needTwoReports": "Upload another report to see trends.",
+    "notEnoughOutlier": "Not enough data for statistical comparison."
+  }
+}
