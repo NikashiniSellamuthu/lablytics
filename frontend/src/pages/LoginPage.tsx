@@ -6,6 +6,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { DisclaimerBanner } from "../components/DisclaimerBanner";
 import { useAuth } from "../context/AuthContext";
 import { ApiError } from "../lib/api";
+import { isDemoMode } from "../lib/demoMode";
 
 const schema = z.object({
   email: z.string().email("Please enter a valid email address."),
@@ -51,6 +52,32 @@ export const LoginPage: React.FC = () => {
           <p className="mt-1 text-sm text-slate-600">
             Access your private uploaded lab reports and trends.
           </p>
+
+          {isDemoMode() && (
+            <div className="mt-4 rounded-lg border border-sky-300 bg-sky-50 p-3 text-xs text-sky-950">
+              <p className="font-semibold">Browser-Only Static Demo Mode</p>
+              <p className="mt-1">
+                No backend connected — all data is 100% synthetic and stored locally in your
+                browser.
+              </p>
+              <div className="mt-2.5 flex flex-wrap gap-2">
+                <button
+                  type="button"
+                  onClick={() => onSubmit({ email: "demo@example.com", password: "DemoUser123!" })}
+                  className="rounded-md bg-teal-700 px-3 py-1.5 font-semibold text-white hover:bg-teal-800"
+                >
+                  Try Demo User
+                </button>
+                <button
+                  type="button"
+                  onClick={() => onSubmit({ email: "admin@example.com", password: "DemoAdmin123!" })}
+                  className="rounded-md bg-indigo-700 px-3 py-1.5 font-semibold text-white hover:bg-indigo-800"
+                >
+                  Try Demo Admin
+                </button>
+              </div>
+            </div>
+          )}
 
           {serverError && (
             <div

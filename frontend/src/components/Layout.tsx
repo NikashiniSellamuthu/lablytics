@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import { useAuth } from "../context/AuthContext";
 import { useI18n } from "../i18n";
+import { isDemoMode } from "../lib/demoMode";
 import { DisclaimerBanner } from "./DisclaimerBanner";
 
 export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
@@ -186,6 +187,24 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
       </header>
 
       <main id="main-content" className="mx-auto w-full max-w-7xl flex-1 px-4 py-6 sm:px-6">
+        {isDemoMode() && (
+          <div className="mb-3 flex flex-wrap items-center justify-between gap-2 rounded-lg border border-sky-200 bg-sky-50 px-3 py-2 text-xs text-sky-950">
+            <span>
+              <strong>Static Demo Mode:</strong> Running in your browser with 100% synthetic
+              sample data (no server or real OCR).
+            </span>
+            <button
+              type="button"
+              onClick={() => {
+                localStorage.removeItem("lablytics_static_demo_store_v1");
+                window.location.reload();
+              }}
+              className="font-semibold underline hover:text-sky-800"
+            >
+              Reset demo data
+            </button>
+          </div>
+        )}
         <div className="mb-5">
           <DisclaimerBanner compact />
         </div>
