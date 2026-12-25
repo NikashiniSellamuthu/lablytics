@@ -1,0 +1,15 @@
+repos:
+  - repo: local
+    hooks:
+      - id: block-uploads-and-non-synthetic-media
+        name: Block uploads/ and non-synthetic PDFs/images
+        entry: python scripts/check_no_uploads.py
+        language: system
+        pass_filenames: true
+        always_run: false
+
+      - id: check-forbidden-secrets
+        name: Prevent committing .env files
+        entry: python -c "import sys; bad=[f for f in sys.argv[1:] if f.endswith('.env') and not f.endswith('.env.example')]; sys.exit(1 if bad else 0)"
+        language: system
+        types: [file]
