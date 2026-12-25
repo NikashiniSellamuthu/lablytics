@@ -1,3 +1,6 @@
+import { demoApiFetch, demoApiFetchBlob } from "./demoApi";
+import { isDemoMode } from "./demoMode";
+
 const API_BASE = import.meta.env.VITE_API_BASE_URL || "/api/v1";
 
 const ACCESS_KEY = "lablytics_access_token";
@@ -60,6 +63,14 @@ export async function apiFetch<T>(
   options: RequestInit = {},
   retryOn401 = true
 ): Promise<T> {
+  if (isDemoMode()) {
+    try {
+      return await demoApiFetch<T>(path, options);
+    } catch (err: unknown) {
+      const e = err as Error & { status?: number; code?: string };
+      throw new ApiError(e.message || "Demo request failed", e.status || 400, e.code);
+    }
+  }
   const headers = new Headers(options.headers || {});
   const token = getAccessToken();
   if (token) {
@@ -104,6 +115,9 @@ export async function apiFetch<T>(
 }
 
 export async function apiFetchBlob(path: string): Promise<Blob> {
+  if (isDemoMode()) {
+    return demoApiFetchBlob(path);
+  }
   const headers = new Headers();
   const token = getAccessToken();
   if (token) headers.set("Authorization", `Bearer ${token}`);
